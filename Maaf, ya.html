@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B1B3F">
+<title>Maaf, ya.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,300;1,9..144,400&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--n:#0B1B3F;--nd:#060f26;--b:#1E4FD8;--s:#A8C8FF;--y:#FFD23F;--c:#FFF4CC;--f:'Fraunces',Georgia,serif;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit;margin:0}
+html{scroll-padding-top:env(safe-area-inset-top,0px);background:var(--n)}
+body{background:var(--n);color:var(--c);font:400 1rem/1.6 'DM Sans',system-ui,sans-serif;overflow-x:hidden;-webkit-tap-highlight-color:transparent}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;opacity:.07;z-index:50;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+section{height:100vh;height:100svh;position:relative;overflow:hidden}
+.prog{position:fixed;left:0;right:0;top:env(safe-area-inset-top,0px);height:3px;background:var(--y);transform:scaleX(0);transform-origin:left;z-index:70}
+.sk{position:fixed;left:0;top:0;width:12px;height:12px;background:var(--y);clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);pointer-events:none;z-index:60}
+em{color:var(--y)}
+/* hero */
+.hero{background:linear-gradient(#050c22,#0B1B3F 55%,#16388f)}
+.hero>*{position:absolute}
+.stars{inset:-30% 0 0 0}
+.stars i{position:absolute;border-radius:50%;background:#fff;animation:tw 3s infinite ease-in-out}
+.stars i:nth-child(5n){background:var(--y)}
+@keyframes tw{50%{opacity:.15}}
+.moon{left:62%;top:13%;width:clamp(70px,16vw,130px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff7cf,var(--y));box-shadow:0 0 60px 20px rgba(255,210,63,.35),0 0 160px 60px rgba(255,210,63,.15);animation:pl 6s infinite ease-in-out}
+@keyframes pl{50%{box-shadow:0 0 80px 28px rgba(255,210,63,.45),0 0 200px 80px rgba(255,210,63,.2)}}
+.w{font:italic 300 clamp(1rem,3vw,1.7rem)/1 var(--f);color:var(--s);opacity:.4;white-space:nowrap}
+.hill{left:0;width:100%;bottom:0;display:block}
+.h1{height:54%}.h2{height:44%}.h3{height:34%}
+.hero-text{left:0;right:0;top:50%;margin-top:-7rem;text-align:center;padding:0 1.5rem}
+.lab{font-size:.75rem;letter-spacing:.3em;text-transform:uppercase;color:var(--s);margin-bottom:1rem}
+.hero h1{font:italic 300 clamp(2.3rem,8.5vw,5.2rem)/1.05 var(--f);max-width:14em;margin:0 auto}
+.hint{margin-top:1.6rem;font-size:.75rem;letter-spacing:.25em;text-transform:uppercase;color:var(--s)}
+.hint b{display:block;font-size:1.2rem;animation:bn 1.6s infinite}
+@keyframes bn{50%{transform:translateY(8px)}}
+/* day */
+.day{display:grid;place-items:center;background:var(--n)}
+.glow{position:absolute;inset:0;opacity:0;background:radial-gradient(60% 50% at 50% 70%,rgba(255,210,63,.22),transparent 70%)}
+.day-in{position:relative;width:min(92vw,560px);display:grid;gap:1.5rem}
+.tag{font-size:.75rem;letter-spacing:.3em;text-transform:uppercase;color:var(--s)}
+.chat{display:grid;gap:.8rem}
+.b{max-width:82%;padding:.8rem 1.15rem;border-radius:1.3rem;font-size:1.15rem;position:relative}
+.me{justify-self:end;background:var(--b);border-bottom-right-radius:.3rem}
+.her{justify-self:start;background:#16294f;border:1px solid rgba(168,200,255,.25);border-bottom-left-radius:.3rem}
+.strike{position:absolute;left:.8rem;right:.8rem;top:50%;height:3px;margin-top:-1px;background:var(--y);border-radius:2px}
+.fix p{font:italic 400 clamp(1.3rem,5.4vw,1.9rem)/1.3 var(--f)}
+.fix p:first-child{color:var(--y);margin-bottom:.7rem}
+.fix p+p{font-size:clamp(1.05rem,4.2vw,1.4rem)}
+/* horizontal */
+.hz{background:linear-gradient(var(--n),#0e2a6e)}
+.track{display:flex;align-items:center;height:100%;gap:clamp(1rem,4vw,3rem);padding:0 8vw;width:max-content}
+.p{flex:none;width:min(80vw,440px);padding:1.5rem;border-radius:1.6rem;background:rgba(11,27,63,.6);border:1px solid rgba(168,200,255,.25);overflow:hidden}
+.intro{width:min(80vw,400px);padding:0;background:none;border:0}
+.intro h2{font:italic 300 clamp(2.5rem,10vw,4.6rem)/1 var(--f)}
+.intro small{display:block;margin-top:1.2rem;color:var(--s);letter-spacing:.2em;text-transform:uppercase;font-size:.75rem}
+.num{font:italic 300 4rem/1 var(--f);color:transparent;-webkit-text-stroke:1px var(--y)}
+.art{width:100%;height:140px;display:block;margin:.4rem 0 1rem;fill:none;stroke:var(--s);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.art .y{stroke:var(--y)}.art .f{fill:var(--y);stroke:none}
+.p p{font:italic 400 clamp(1.2rem,4.6vw,1.5rem)/1.4 var(--f)}
+mark{background:linear-gradient(transparent 62%,rgba(255,210,63,.5) 62%);color:inherit}
+.bar{position:absolute;left:8vw;right:8vw;bottom:calc(2rem + env(safe-area-inset-bottom,0px));height:2px;background:rgba(168,200,255,.2)}
+.bar i{display:block;height:100%;background:var(--y);transform:scaleX(0);transform-origin:left}
+/* end */
+.end{background:linear-gradient(#0B1B3F,#1E4FD8 65%,#5b8cf0)}
+.end>*{position:absolute}
+.dawn{inset:0;opacity:0;background:linear-gradient(transparent 35%,rgba(255,226,140,.65) 78%,#fff0b8)}
+.sun{width:min(62vw,340px);aspect-ratio:1;left:calc(50% - min(31vw,170px));bottom:2%;border-radius:50%;background:radial-gradient(circle,#fff6c9 0,var(--y) 55%,rgba(255,210,63,0) 72%)}
+.fh{left:0;bottom:0;width:100%;height:36%;display:block}
+.end-text{left:0;right:0;top:12%;text-align:center;padding:0 1.5rem}
+.big{font:italic 300 clamp(3.6rem,17vw,8rem)/1 var(--f)}
+.ch{display:inline-block}.sp{display:inline-block;width:.28em}
+.sub{margin-top:.8rem;font:italic 300 clamp(1.1rem,4.4vw,1.5rem)/1.3 var(--f)}
+.btn{display:inline-block;margin-top:1.5rem;padding:.9rem 1.6rem;border-radius:999px;background:var(--y);color:var(--n);font-weight:500;text-decoration:none;box-shadow:0 8px 30px rgba(255,210,63,.4);transition:transform .2s}
+.btn:active{transform:scale(.95)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:4px}
+</style>
+</head>
+<body>
+<div class="prog" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="fg" viewBox="0 0 30 60"><circle cx="15" cy="9" r="8"/><path d="M3 60Q3 22 15 22Q27 22 27 60Z"/></symbol></svg>
+
+<main>
+<section class="hero" id="hero">
+  <div class="stars" data-s=".25" aria-hidden="true"></div>
+  <div class="moon" data-s=".4" data-m="-14" aria-hidden="true"></div>
+  <span class="w" style="left:8%;top:22%" data-s="-.12" data-m="20" aria-hidden="true">maaf</span>
+  <span class="w" style="left:72%;top:42%" data-s=".3" data-m="-26" aria-hidden="true">kata</span>
+  <span class="w" style="left:16%;top:62%" data-s="-.28" data-m="30" aria-hidden="true">kmu</span>
+  <span class="w" style="left:82%;top:20%" data-s="-.2" data-m="16" aria-hidden="true">ak</span>
+  <svg class="hill h1" data-s=".22" data-m="-8" viewBox="0 0 800 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0 300V120Q150 60 300 110T600 90T800 130V300Z" fill="#17399a"/></svg>
+  <svg class="hill h2" data-s=".11" data-m="-16" viewBox="0 0 800 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0 300V150Q200 90 380 150T800 120V300Z" fill="#102a74"/></svg>
+  <svg class="hill h3" viewBox="0 0 800 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 300V220Q200 180 400 215T800 195V300Z" fill="#060f26"/><use href="#fg" x="300" y="152" width="30" height="60" fill="#04091a"/><use href="#fg" x="490" y="150" width="30" height="60" fill="#04091a"/></svg>
+  <div class="hero-text" data-s="-.1">
+    <p class="lab">untuk kmu</p>
+    <h1>Ada kalimat kecil yang jatuh di tempat yang <em>salah.</em></h1>
+    <p class="hint">scroll pelan-pelan ya<b>↓</b></p>
+  </div>
+</section>
+
+<section class="day" id="day">
+  <div class="glow"></div>
+  <div class="day-in">
+    <p class="tag">hari ini</p>
+    <div class="chat">
+      <div class="b me" id="b1"><span>gimana se kmu</span><i class="strike"></i></div>
+      <div class="b her" id="b2">kan ak nggatau 🥺</div>
+    </div>
+    <div class="fix">
+      <p id="f1">Bukan salahmu ngga tau.</p>
+      <p id="f2">Harusnya ak tanya baik-baik, bukan nanya sambil bikin kmu ngerasa salah.</p>
+    </div>
+  </div>
+</section>
+
+<section class="hz" id="hz">
+  <div class="track">
+    <article class="p intro"><h2>Yang sebenarnya <em>kumaksud</em></h2><small>terus scroll →</small></article>
+    <article class="p"><div class="num">01</div>
+      <svg class="art" viewBox="0 0 300 150" aria-hidden="true"><path d="M60 30h180a14 14 0 0 1 14 14v46a14 14 0 0 1-14 14H140l-30 24v-24H60a14 14 0 0 1-14-14V44a14 14 0 0 1 14-14z"/><path class="f" d="M150 92C120 72 124 52 140 52C146 52 150 56 150 60C150 56 154 52 160 52C176 52 180 72 150 92Z"/></svg>
+      <p>Ak ngga bermaksud <mark>mengejek</mark>. Tapi ak ngerti kenapa kedengarannya begitu.</p></article>
+    <article class="p"><div class="num">02</div>
+      <svg class="art" viewBox="0 0 300 150" aria-hidden="true"><path class="f" transform="translate(105 75) scale(1.5)" d="M0-22Q3-3 22 0Q3 3 0 22Q-3 3-22 0Q-3-3 0-22Z"/><path transform="translate(195 75)" d="M0-22Q3-3 22 0Q3 3 0 22Q-3 3-22 0Q-3-3 0-22Z"/><path class="y" stroke-dasharray="2 10" d="M135 75H170"/></svg>
+      <p>Kmu <mark>ngga harus tau semuanya</mark>. Ak juga nggak.</p></article>
+    <article class="p"><div class="num">03</div>
+      <svg class="art" viewBox="0 0 300 150" aria-hidden="true"><rect x="80" y="35" width="140" height="90" rx="10"/><path d="M80 45L150 95L220 45"/><path class="y" d="M150 118C140 111 142 104 147 104C149 104 150 106 150 107C150 106 151 104 153 104C158 104 160 111 150 118Z"/></svg>
+      <p>Yang kmu bilang ‘kan ak nggatau’ itu, ak baca berkali-kali. Dan ak <mark>ngerasa bersalah</mark>.</p></article>
+    <article class="p"><div class="num">04</div>
+      <svg class="art" viewBox="0 0 300 150" aria-hidden="true"><path class="y" d="M40 80L260 30L190 120L150 90L130 125L120 88Z"/><path stroke-dasharray="2 10" d="M20 125Q60 145 105 112"/></svg>
+      <p>Ke depannya, kalau ak ngga ngerti, ak bakal <mark>tanya</mark>, bukan nyalahin.</p></article>
+  </div>
+  <div class="bar" aria-hidden="true"><i></i></div>
+</section>
+
+<section class="end" id="end">
+  <div class="dawn"></div>
+  <div class="sun"></div>
+  <svg class="fh" viewBox="0 0 800 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 300V220Q200 180 400 215T800 195V300Z" fill="#060f26"/><g id="fa"><use href="#fg" x="358" y="153" width="30" height="60" fill="#04091a"/></g><g id="fb"><use href="#fg" x="396" y="154" width="30" height="60" fill="#04091a"/></g><circle id="lamp" cx="391" cy="172" r="16" fill="#FFD23F" opacity="0"/></svg>
+  <div class="end-text">
+    <h2 class="big">Maaf ya.</h2>
+    <p class="sub">Kata-kataku lagi kurang rapi hari ini.</p>
+    <a class="btn" id="wa" href="#">Udah ga sedih lagi kan? 💛</a>
+  </div>
+</section>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+const WA_NUMBER = ''; // nomor WA kmu, format 628xxxxxxxxxx
+gsap.registerPlugin(ScrollTrigger);
+ScrollTrigger.config({ignoreMobileResize:true});
+const $ = s => document.querySelector(s), $$ = s => gsap.utils.toArray(s);
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const R = gsap.utils.random;
+
+/* bintang */
+const st = $('.stars');
+for (let i = 0; i < 90; i++) {
+  const s = document.createElement('i'), z = Math.random();
+  s.style.cssText = `left:${R(0,100)}%;top:${R(0,100)}%;width:${1+z*2}px;height:${1+z*2}px;animation-delay:${-R(0,5)}s;animation-duration:${R(2,6)}s`;
+  st.appendChild(s);
+}
+
+/* huruf finale */
+const big = $('.big');
+big.setAttribute('aria-label', big.textContent);
+big.innerHTML = [...big.textContent].map(c => c === ' ' ? '<span class="sp"></span>' : `<span class="ch" aria-hidden="true">${c}</span>`).join('');
+
+/* sparkle */
+function spark(x, y, n = 1, spread = 40) {
+  if (reduce) return;
+  for (let i = 0; i < n; i++) {
+    const e = document.createElement('i'); e.className = 'sk'; document.body.appendChild(e);
+    gsap.set(e, {x: x - 6, y: y - 6, scale: R(.5, 1.3), rotation: R(0, 90)});
+    gsap.to(e, {x: x - 6 + R(-spread, spread), y: y - 6 + R(-spread, spread * 1.5), opacity: 0, scale: 0, rotation: '+=120', duration: R(.7, 1.3), ease: 'power2.out', onComplete: () => e.remove()});
+  }
+}
+let last = 0;
+const trail = (x, y) => { const t = performance.now(); if (t - last > 45) { last = t; spark(x, y, 1, 18); } };
+addEventListener('pointerdown', e => { spark(e.clientX, e.clientY, 10, 60); if (e.pointerType === 'touch' && navigator.vibrate) navigator.vibrate(8); });
+addEventListener('pointermove', e => { if (e.pointerType === 'mouse') trail(e.clientX, e.clientY); });
+addEventListener('touchmove', e => { const t = e.touches[0]; if (t) trail(t.clientX, t.clientY); }, {passive: true});
+
+/* progress */
+gsap.to('.prog', {scaleX: 1, ease: 'none', scrollTrigger: {start: 0, end: 'max', scrub: .3}});
+
+/* 1. hero parallax */
+gsap.from('.hero-text > *', {y: 30, opacity: 0, stagger: .25, duration: 1.2, ease: 'power3.out', delay: .3});
+$$('#hero [data-s]').forEach(el => gsap.to(el, {
+  y: () => parseFloat(el.dataset.s) * $('#hero').offsetHeight, ease: 'none',
+  scrollTrigger: {trigger: '#hero', start: 'top top', end: 'bottom top', scrub: true, invalidateOnRefresh: true}
+}));
+gsap.to('.hero-text', {opacity: 0, ease: 'none', scrollTrigger: {trigger: '#hero', start: 'top top', end: '55% top', scrub: true}});
+if (matchMedia('(hover:hover)').matches && !reduce) {
+  const qs = $$('#hero [data-m]').map(el => ({q: gsap.quickTo(el, 'x', {duration: 1, ease: 'power3'}), m: +el.dataset.m}));
+  addEventListener('pointermove', e => { const nx = e.clientX / innerWidth - .5; qs.forEach(o => o.q(nx * o.m)); });
+}
+
+/* 2. pinned: hari ini */
+gsap.set('.strike', {scaleX: 0, transformOrigin: 'left center'});
+gsap.timeline({scrollTrigger: {trigger: '#day', start: 'top top', end: '+=260%', pin: true, scrub: .8, anticipatePin: 1}})
+  .from('.tag', {opacity: 0, duration: .3})
+  .from('#b1', {y: 40, opacity: 0, scale: .9, duration: .5})
+  .from('#b2', {y: 40, opacity: 0, scale: .9, duration: .5}, '+=.2')
+  .to('.strike', {scaleX: 1, duration: .6}, '+=.3')
+  .to('#b1', {opacity: .35, duration: .4}, '<')
+  .to('.glow', {opacity: 1, duration: .9}, '<')
+  .from('#f1', {y: 30, opacity: 0, duration: .6})
+  .from('#f2', {y: 30, opacity: 0, duration: .6}, '+=.2')
+  .to({}, {duration: .6});
+
+/* 3. horizontal */
+const track = $('.track'), dist = () => track.scrollWidth - innerWidth;
+const hz = gsap.to(track, {x: () => -dist(), ease: 'none', scrollTrigger: {
+  trigger: '#hz', start: 'top top', end: () => '+=' + dist(), pin: true, scrub: .6, invalidateOnRefresh: true, anticipatePin: 1,
+  onUpdate: s => gsap.set('.bar i', {scaleX: s.progress})
+}});
+$$('.p:not(.intro)').forEach(p => {
+  const ca = {trigger: p, containerAnimation: hz, start: 'left right', end: 'right left', scrub: true};
+  gsap.fromTo(p.querySelector('.art'), {x: 28}, {x: -28, ease: 'none', scrollTrigger: ca});
+  gsap.fromTo(p.querySelector('.num'), {x: -30}, {x: 30, ease: 'none', scrollTrigger: ca});
+  gsap.from(p.querySelector('p'), {y: 30, opacity: 0, duration: .7, scrollTrigger: {trigger: p, containerAnimation: hz, start: 'left 85%', toggleActions: 'play none none reverse'}});
+});
+
+/* 4. finale */
+gsap.set('.ch', {x: () => R(-180, 180), y: () => R(-160, 160), rotation: () => R(-60, 60), opacity: 0});
+gsap.timeline({scrollTrigger: {trigger: '#end', start: 'top top', end: '+=180%', pin: true, scrub: .8, anticipatePin: 1}})
+  .to('.dawn', {opacity: 1, duration: 1.6}, 0)
+  .fromTo('.sun', {y: () => innerHeight * .55}, {y: 0, duration: 1.6, ease: 'power1.out'}, 0)
+  .fromTo('#fa', {x: -110}, {x: 0, duration: 1.6}, 0)
+  .fromTo('#fb', {x: 110}, {x: 0, duration: 1.6}, 0)
+  .to('.ch', {x: 0, y: 0, rotation: 0, opacity: 1, stagger: .08, duration: .7, ease: 'back.out(1.6)'}, .4)
+  .to('#lamp', {opacity: .9, duration: .5}, 1.4)
+  .from('.sub, .btn', {y: 20, opacity: 0, stagger: .25, duration: .6}, 1.6)
+  .to({}, {duration: .5});
+
+/* tombol WA */
+$('#wa').addEventListener('click', e => {
+  e.preventDefault();
+  const r = $('#wa').getBoundingClientRect();
+  spark(r.left + r.width / 2, r.top + r.height / 2, 24, 120);
+  if (WA_NUMBER) setTimeout(() => { location.href = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent('Udah ga sedih kok 💛'); }, 450);
+});
+
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => ScrollTrigger.refresh());
+</script>
+</body>
+</html>
